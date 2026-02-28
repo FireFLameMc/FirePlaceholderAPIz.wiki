@@ -1,3 +1,3 @@
-Credits for PlaceholderAPI plugin's Owners
+# Credits for PlaceholderAPI plugin's Owners
 
 * [@PlaceholderAPI](https://github.com/PlaceholderAPI)
