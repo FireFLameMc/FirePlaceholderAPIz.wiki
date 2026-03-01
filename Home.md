@@ -390,3 +390,33 @@
    * No Expansions
  ## Z
    * No Expansions
+
+# Standalone
+
+Expansions listed here don't need any plugin or extra library to function properly, unless mentioned otherwise.
+A majority of these Expansions are maintained by the **FirePlaceholderAPI** team and can be considered official.
+
+* ### Advancements
+> /papi ecloud download Advancements
+
+More info about this expansion can be found on the [GitHub-Repository](https://github.com/matahombres/Advancements).
+``
+%Advancements_<advancement>%
+%Advancements_player_<player>;<advancement>%
+%Advancements_list%
+%Advancements_list_<command>%
+%Advancements_playerList_<player>%
+%Advancements_playerList_<player>,<command>%
+%Advancements_listFormat%
+%Advancements_playerListFormat_<player>%
+%Advancements_completedAmount%
+%Advancements_completedAmount_<category>%
+%Advancements_playerCompletedAmount_<player>%
+%Advancements_playerCompletedAmount_<player>,<category>%
+%Advancements_remainingAmount%
+%Advancements_remainingAmount_<category>%
+%Advancements_playerRemainingAmount_<player>%
+%Advancements_playerRemainingAmount_<player>,<category>%
+``
+
+
